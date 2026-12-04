@@ -11,54 +11,47 @@ CLOUD RESCUE is a practical infrastructure project based on a fictional company 
 
 The project simulates the development and management of a small business IT environment. Its purpose is to understand how infrastructure components interact, investigate technical issues and implement effective solutions.
 
-The environment will evolve progressively, starting with virtualization and networking and expanding into Linux administration, cloud technologies and infrastructure automation.
+Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent Factory).
 
-## 2. Project Objectives
+## 2. Current Infrastructure
 
-- Design and configure virtual machines
-- Build and understand network connectivity
-- Deploy and administer Linux servers
-- Configure and manage web services
-- Monitor infrastructure and investigate incidents
-- Apply security best practices
-- Explore cloud deployment and automation
+| Host | Role | OS | Network | IP address |
+|---|---|---|---|---|
+| NovaTech-Debian-Server | Main server | Debian 13 | NAT + NovaTech-LAN | 10.0.2.15 / 192.168.10.10 |
+| NovaTech-Linux-Client01 | Employee workstation | Debian 13 | NovaTech-LAN | 192.168.10.20 |
 
-## 3. Technologies and Tools
+- Internal network: `NovaTech-LAN` — `192.168.10.0/24`
+- Planned gateway: `192.168.10.1` (not yet implemented)
+- Virtualization: Oracle VirtualBox
 
-The following technologies will be introduced through practical exercises:
+## 3. Project Roadmap
+
+| Mission | Status |
+|---|---|
+| 01 — Virtualization Lab | ✅ Completed |
+| 02 — Network Configuration | ✅ Completed |
+| 03 — Linux Server Deployment (incl. SSH remote access) | ✅ Completed |
+| 04 — Web Server Deployment | 🔄 In progress |
+| 05 — Incident Investigation and Troubleshooting | ⏳ Planned |
+| 06 — Infrastructure Security | ⏳ Planned |
+| 07 — Cloud Infrastructure Deployment | ⏳ Planned |
+| 08 — Infrastructure Automation (Terraform) | ⏳ Planned |
+
+## 4. Technologies and Tools
 
 | Technology | Application |
 |---|---|
 | VirtualBox | Virtualization and virtual machines |
-| Linux | Server administration |
-| Networking | Network configuration and troubleshooting |
-| Cloud Platform | Cloud infrastructure deployment |
-| Terraform | Infrastructure as Code |
-
-Additional tools may be introduced as the project develops.
-
-## 4. Project Roadmap
-
-### Phase 1 — Infrastructure Foundations
-
-- [ ] Mission 01 — Virtualization Lab
-- [ ] Mission 02 — Network Configuration
-- [ ] Mission 03 — Linux Server Deployment
-
-### Phase 2 — Operations and Security
-
-- [ ] Mission 04 — Web Server Deployment
-- [ ] Mission 05 — Incident Investigation and Troubleshooting
-- [ ] Mission 06 — Infrastructure Security
-
-### Phase 3 — Cloud and Automation
-
-- [ ] Mission 07 — Cloud Infrastructure Deployment
-- [ ] Mission 08 — Infrastructure Automation
+| Debian Linux | Server and client administration |
+| SSH | Remote administration |
+| Networking | Static addressing, connectivity tests |
+| Nginx | Web server (in progress) |
+| Cloud Platform | Cloud infrastructure deployment (planned) |
+| Terraform | Infrastructure as Code (planned) |
 
 ## 5. Incident Management
 
-Technical incidents will be documented through structured reports containing:
+Technical incidents are documented through structured reports:
 
 - Incident description
 - Symptoms and impact
@@ -67,13 +60,24 @@ Technical incidents will be documented through structured reports containing:
 - Resolution
 - Verification
 
+Reports are collected in the `troubleshooting/` folder.
+
 ## 6. Documentation
 
-Each mission will include relevant technical notes, configuration details, screenshots and lessons learned.
+Each mission includes technical notes, configuration details, screenshots and lessons learned. The documentation reflects the actual implementation and the challenges encountered during development.
 
-The documentation will reflect the actual implementation and the challenges encountered during development.
+## 7. Learning Path
 
-## 7. Project Status
+| Project area | Related course modules |
+|---|---|
+| Network and IP addressing | Networking Fundamentals |
+| Linux servers and clients | Linux Fundamentals, Virtualization |
+| SSH and web services | Networking Fundamentals, Infrastructure Lab |
+| Security | Cybersecurity Fundamentals, IAM |
+| Cloud and Terraform | Cloud Computing, Scripting and DevOps |
+| Reports and runbooks | Tech Writing, IT Service Management |
+
+## 8. Project Status
 
 **Status:** In Progress
 
