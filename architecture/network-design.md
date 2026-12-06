@@ -1,72 +1,41 @@
 # NovaTech Solutions
-### Building a corporate network from scratch
+### Network design
 
 ---
 
-## The project
-
-CLOUD RESCUE is a hands-on infrastructure project built around a fictional company called NovaTech Solutions.
-
-The goal is to design and develop a small corporate IT environment using virtual machines, Linux systems and networking technologies.
-
-Rather than following a predefined configuration, the infrastructure will be built progressively, documenting each decision, configuration and technical challenge along the way.
-
 ## The environment
 
-The planned infrastructure represents a small company's internal IT network.
+NovaTech Solutions is a fictional company used as the scenario for the CLOUD RESCUE project. Its internal network is built with virtual machines in VirtualBox.
 
-At its core, there will be a Debian server responsible for providing central services. Employee workstations will connect to the network and communicate with the server.
+## Current components
 
-As the environment grows, additional components will be introduced, including a second server, network security controls and monitoring tools.
+| Component | Status |
+|---|---|
+| Debian Server (192.168.10.10) | Deployed, SSH enabled |
+| Linux Client 01 (192.168.10.20) | Deployed, static IP verified |
+| Internal network NovaTech-LAN (192.168.10.0/24) | Operational |
+| Linux Client 02 (192.168.10.21) | Planned |
+| Gateway / firewall (192.168.10.1) | Planned |
 
-The initial setup will include:
+## Network design
 
-- A Debian Linux server
-- Two employee workstations
-- A virtual corporate network
-- A firewall and network gateway
+- The Server has two adapters: a NAT adapter (Internet access, assigned by VirtualBox) and an adapter on the internal network `NovaTech-LAN`.
+- Clients are connected only to `NovaTech-LAN`.
+- Addressing is documented in `ip-addressing-plan.md`; the layout is in `network-topology.md`.
 
-## How it will work
+## Verified so far
 
-The project starts with virtualization and the deployment of the first Debian server.
+- Server ↔ Client 01 connectivity (ping, 0% packet loss)
+- Static IP persistence on Client 01 after reboot
+- Remote administration from Client 01 to the Server via SSH
 
-Once the server is operational, the network will be configured and additional virtual machines will be connected.
+## Next steps
 
-Connectivity, IP addressing and communication between systems will be tested before introducing further services.
-
-The final environment will gradually include remote administration, web hosting, access management, security and monitoring.
-
-## Technology stack
-
-The infrastructure will be developed using technologies selected for their practical relevance to system administration and cloud engineering.
-
-**Virtualization:** VirtualBox
-
-**Operating systems:** Debian Linux
-
-**Networking:** IP addressing, subnetting, DNS and network configuration
-
-**Server services:** SSH and Nginx
-
-**Security:** Firewall rules, user permissions and access control
-
-**Automation:** Terraform and scripting (future implementation)
-
-Additional technologies may be introduced as the project develops.
+Web server (Nginx), user and access management, firewall rules, monitoring, and later cloud deployment and automation with Terraform.
 
 ## Development approach
 
-Every component will be implemented and tested before moving to the next stage.
-
-The documentation will reflect the actual work performed, including configuration details, screenshots, connectivity tests and troubleshooting.
-
-Technical problems will not simply be hidden or skipped. They will become part of the project, with their causes, investigation and solutions recorded.
-
-## Project status
-
-**Current stage:** Architecture and infrastructure planning.
-
-The network design has been documented. Virtual machines, services and security configurations will be implemented progressively.
+Every component is implemented and tested before moving to the next stage. Technical problems are not hidden: causes, investigation and solutions are documented in `troubleshooting/`.
 
 ---
 
