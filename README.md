@@ -45,7 +45,7 @@ Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent 
 | Debian Linux | Server and client administration |
 | SSH | Remote administration |
 | Networking | Static addressing, connectivity tests |
-| Nginx | Web server (in progress) |
+| Nginx | Web server (planned) |
 | Cloud Platform | Cloud infrastructure deployment (planned) |
 | Terraform | Infrastructure as Code (planned) |
 
