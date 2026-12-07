@@ -11,7 +11,6 @@ All notable changes to the CLOUD RESCUE infrastructure and documentation are rec
 - Verified persistent static IP on Client01 (`192.168.10.20/24`) after reboot
 - Resolved the `networking.service` incident on Client01
 - Configured SSH remote access from Client01 to the Debian Server
-- Started Mission 04: web server deployment
 
 ## Earlier
 - Created NovaTech-Debian-Server (Debian 13) with NAT and internal network adapters
