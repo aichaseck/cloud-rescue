@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to the CLOUD RESCUE infrastructure and documentation are recorded here, newest first.
+
+## 2026-12-07
+- Updated `ip-addressing-plan.md`, `network-design.md` and `network-topology.md` with the current implementation status
+- Added incident report for the Client01 networking error (`troubleshooting/client01-networking-error.md`)
+- Updated README with infrastructure, mission status and learning path
+
+## 2026-12-03
+- Verified persistent static IP on Client01 (`192.168.10.20/24`) after reboot
+- Resolved the `networking.service` incident on Client01
+- Configured SSH remote access from Client01 to the Debian Server
+- Started Mission 04: web server deployment
+
+## Earlier
+- Created NovaTech-Debian-Server (Debian 13) with NAT and internal network adapters
+- Created NovaTech-Linux-Client01 (Debian 13) on the internal network
+- Configured the internal network `NovaTech-LAN` (`192.168.10.0/24`)
+- Documented the initial network architecture and IP addressing plan
