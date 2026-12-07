@@ -31,7 +31,7 @@ Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent 
 | 01 — Virtualization Lab | ✅ Completed |
 | 02 — Network Configuration | ✅ Completed |
 | 03 — Linux Server Deployment (incl. SSH remote access) | ✅ Completed |
-| 04 — Web Server Deployment | 🔄 In progress |
+| 04 — Web Server Deployment | ⏳ Planned
 | 05 — Incident Investigation and Troubleshooting | ⏳ Planned |
 | 06 — Infrastructure Security | ⏳ Planned |
 | 07 — Cloud Infrastructure Deployment | ⏳ Planned |
