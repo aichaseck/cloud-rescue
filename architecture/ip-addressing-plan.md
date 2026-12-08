@@ -43,4 +43,6 @@ Client01 (`enp0s3` on NovaTech-LAN):
 
 ![Client01 IP address](../screenshots/04-client-ip.png)
 
-See also: `troubleshooting/client01-networking-error.md`
+See also:
+- [Incident: Client01 networking error](../troubleshooting/client01-networking-error.md)
+- [Incident: Server enp0s8 down](../troubleshooting/server-enp0s8-down.md)
