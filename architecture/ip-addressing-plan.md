@@ -33,4 +33,14 @@ The Debian Server has a second network adapter (`enp0s3`, NAT) with address `10.
 - **Remote access:** SSH from Client 01 to the Server is working.
 - **Gateway and Client 02:** not yet implemented.
 
+## Evidence
+
+Server (`enp0s8` on NovaTech-LAN):
+
+![Server IP addresses](../screenshots/01-server-ip.png)
+
+Client01 (`enp0s3` on NovaTech-LAN):
+
+![Client01 IP address](../screenshots/04-client-ip.png)
+
 See also: `troubleshooting/client01-networking-error.md`
