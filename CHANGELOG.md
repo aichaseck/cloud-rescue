@@ -2,6 +2,12 @@
 
 All notable changes to the CLOUD RESCUE infrastructure and documentation are recorded here, newest first.
 
+## 2026-12-08
+- Diagnosed and fixed Server `enp0s8` down after reboot (missing configuration and typo); see `troubleshooting/server-enp0s8-down.md`
+- Made the Server internal address persistent in `/etc/network/interfaces`
+- Added screenshots for network, SSH and both incidents
+- Added SSH remote access documentation and documentation links in README
+
 ## 2026-12-07
 - Updated `ip-addressing-plan.md`, `network-design.md` and `network-topology.md` with the current implementation status
 - Added incident report for the Client01 networking error (`troubleshooting/client01-networking-error.md`)
