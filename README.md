@@ -77,6 +77,16 @@ Each mission includes technical notes, configuration details, screenshots and le
 | Cloud and Terraform | Cloud Computing, Scripting and DevOps |
 | Reports and runbooks | Tech Writing, IT Service Management |
 
+## Documentation
+
+- [IP addressing plan](architecture/ip-addressing-plan.md)
+- [Network design](architecture/network-design.md)
+- [Network topology](architecture/network-topology.md)
+- [SSH remote access](docs/ssh-remote-access.md)
+- [Incident: Client01 networking error](troubleshooting/client01-networking-error.md)
+- [Incident: Server enp0s8 down](troubleshooting/server-enp0s8-down.md)
+- [Changelog](CHANGELOG.md)
+
 ## 8. Project Status
 
 **Status:** In Progress
