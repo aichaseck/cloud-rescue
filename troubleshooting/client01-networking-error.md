@@ -41,6 +41,9 @@ Rewrote the configuration file with a clean static block for `enp0s3` and reboot
 - `ping -c 3 192.168.10.10` → 3 sent, 3 received, 0% packet loss (~2.4 ms)
 - The address was applied automatically after the reboot (persistent).
 
+![Servizio di rete del Client](../screenshots/05-client-networking-ok.png)
+![Ping dal Client al Server](../screenshots/06-client-ping-server.png)
+
 ## 7. Lessons learned
 - `ifup` and `ifquery` are in `/usr/sbin`, which is not in a normal user's PATH: use `su -` to get root's environment.
 - Always read the actual error (`systemctl status`, `journalctl -xeu`) before rewriting a configuration blindly.
