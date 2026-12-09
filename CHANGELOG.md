@@ -5,7 +5,7 @@ All notable changes to the CLOUD RESCUE infrastructure and documentation are rec
 ## 2026-12-09
 - Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
 - Rebooted and verified that `enp0s8` stays UP with 192.168.10.10/24
-- - Installed and verified Apache2 web server on the Server (Mission 04)
+- Installed and verified Apache2 web server on the Server (Mission 04)
 - Tested HTTP access from Client01 (200 OK)
 - Added `docs/web-server-apache.md` with screenshots
 
