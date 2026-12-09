@@ -31,7 +31,7 @@ Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent 
 | 01 — Virtualization Lab | ✅ Completed |
 | 02 — Network Configuration | ✅ Completed |
 | 03 — Linux Server Deployment (incl. SSH remote access) | ✅ Completed |
-| 04 — Web Server Deployment | ⏳ Planned
+| 04 — Web Server Deployment | ✅ Completed
 | 05 — Incident Investigation and Troubleshooting | ⏳ Planned |
 | 06 — Infrastructure Security | ⏳ Planned |
 | 07 — Cloud Infrastructure Deployment | ⏳ Planned |
@@ -83,6 +83,7 @@ Each mission includes technical notes, configuration details, screenshots and le
 - [Network design](architecture/network-design.md)
 - [Network topology](architecture/network-topology.md)
 - [SSH remote access](docs/ssh-remote-access.md)
+- [Web Server (Apache2)](docs/web-server-apache.md)
 - [Incident: Client01 networking error](troubleshooting/client01-networking-error.md)
 - [Incident: Server enp0s8 down](troubleshooting/server-enp0s8-down.md)
 - [Changelog](CHANGELOG.md)
