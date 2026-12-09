@@ -2,6 +2,10 @@
 
 All notable changes to the CLOUD RESCUE infrastructure and documentation are recorded here, newest first.
 
+## 2026-12-09
+- Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
+- Rebooted and verified that `enp0s8` stays UP with 192.168.10.10/24
+
 ## 2026-12-08
 - Diagnosed and fixed Server `enp0s8` down after reboot (missing configuration and typo); see `troubleshooting/server-enp0s8-down.md`
 - Made the Server internal address persistent in `/etc/network/interfaces`
