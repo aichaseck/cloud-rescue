@@ -33,7 +33,7 @@ Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent 
 | 03 — Linux Server Deployment (incl. SSH remote access) | ✅ Completed |
 | 04 — Web Server Deployment | ✅ Completed
 | 04b — Web Management Interface (Cockpit) | ✅ Completed |
-| 05 — Incident Investigation and Troubleshooting | ⏳ Planned |
+| 05 — Incident Investigation and Troubleshooting | 🔄 In Progress |
 | 06 — Infrastructure Security | 🔄 In Progress |
 | 07 — Cloud Infrastructure Deployment | ⏳ Planned |
 | 08 — Infrastructure Automation (Terraform) | ⏳ Planned |
