@@ -9,6 +9,8 @@ All notable changes to the CLOUD RESCUE infrastructure and documentation are rec
 - Installed and enabled UFW firewall on the Server (allowed ports 22, 80 and 9090)
 - Verified from Client01: web access works, a non-allowed port times out
 - Added `docs/firewall-ufw.md` with screenshots
+- Changed the SSH firewall rule to `limit` (rate limiting against repeated connection attempts)
+- Verified that SSH from Client01 still works
 
 ## 2026-12-09
 - Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
