@@ -2,6 +2,11 @@
 
 All notable changes to the CLOUD RESCUE infrastructure and documentation are recorded here, newest first.
 
+## 2026-12-14
+- Installed Cockpit on the Server and reached it from the host through VirtualBox port forwarding (9090)
+- Checked Overview, Services and Network pages in Cockpit
+- Added `docs/web-management-cockpit.md` with screenshots
+
 ## 2026-12-09
 - Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
 - Rebooted and verified that `enp0s8` stays UP with 192.168.10.10/24
