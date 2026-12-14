@@ -6,6 +6,9 @@ All notable changes to the CLOUD RESCUE infrastructure and documentation are rec
 - Installed Cockpit on the Server and reached it from the host through VirtualBox port forwarding (9090)
 - Checked Overview, Services and Network pages in Cockpit
 - Added `docs/web-management-cockpit.md` with screenshots
+- Installed and enabled UFW firewall on the Server (allowed ports 22, 80 and 9090)
+- Verified from Client01: web access works, a non-allowed port times out
+- Added `docs/firewall-ufw.md` with screenshots
 
 ## 2026-12-09
 - Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
