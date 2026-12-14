@@ -62,6 +62,23 @@ The firewall is active and enabled at startup. The default policy is `deny (inco
 
 ![UFW status](../screenshots/22-server-ufw-status.png)
 
+### 5. Add rate limiting to SSH
+
+The SSH rule was changed from `allow` to `limit`, which allows SSH but temporarily blocks an address that opens too many connections in a short time (more than 6 in 30 seconds), a common sign of password guessing:
+
+```bash
+ufw limit 22/tcp
+ufw status numbered
+```
+
+UFW replaced the existing rule: `22/tcp` is now `LIMIT IN` for both IPv4 and IPv6.
+
+![SSH rule changed to LIMIT](../screenshots/25-server-ufw-limit-ssh.png)
+
+SSH from Client01 still works after the change:
+
+![SSH from the client with the limit rule](../screenshots/26-client-ssh-con-limit.png)
+
 ## Verification
 
 Tests were run from Client01:
@@ -84,7 +101,7 @@ A timeout (instead of an immediate "connection refused") is the typical sign of 
 
 ## Next steps
 
-- Limit SSH to the internal network and add brute-force protection (`ufw limit`).
+- Limit SSH to the internal network only.
 - Restrict the Cockpit rule to trusted sources.
 - Add a network firewall as gateway of the 192.168.10.0/24 network.
 - Review the firewall logs.
