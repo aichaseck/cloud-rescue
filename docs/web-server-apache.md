@@ -54,6 +54,33 @@ The server answered `200 OK` and the page title is `Apache2 Debian Default Page:
 
 ![Test from the client](../screenshots/18-client-wget-apache.png)
 
+### 5. Replace the default page with a NovaTech page
+
+A backup of the default page was made first, then a custom page was written in the Apache document root. The commands were run from the Cockpit web terminal, where copy and paste is available:
+
+```bash
+cp /var/www/html/index.html /var/www/html/index.html.bak
+cat > /var/www/html/index.html << 'EOF'
+...HTML of the page...
+EOF
+```
+
+The page is a single HTML file with inline CSS. It shows the NovaTech header, a table of the machines in the network (Server and Client01, with their IP addresses) and a table of the services running on the Server (SSH, Apache2, Cockpit, UFW).
+
+Apache serves the new file immediately, without a restart. From Client01 the page title is now the NovaTech one:
+
+![Custom page requested from the client](../screenshots/27-client-pagina-novatech.png)
+
+To view the page in the browser of the host computer, a second VirtualBox port forwarding rule was added (host port 8080 to guest port 80), in the same way as for Cockpit:
+
+| Name | Protocol | Host IP | Host port | Guest IP | Guest port |
+|---|---|---|---|---|---|
+| Web | TCP | 127.0.0.1 | 8080 | 10.0.2.15 | 80 |
+
+The page is reachable at `http://localhost:8080`:
+
+![NovaTech page in the browser](../screenshots/29-browser-pagina-novatech.png)
+
 ## Verification
 
 - Apache2 is active and enabled on the Server.
@@ -70,6 +97,5 @@ The server answered `200 OK` and the page title is `Apache2 Debian Default Page:
 
 ## Next steps
 
-- Replace the default page with a custom NovaTech page.
 - Configure a firewall to allow only the required ports.
 - Add HTTPS.
