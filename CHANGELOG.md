@@ -11,6 +11,9 @@ All notable changes to the CLOUD RESCUE infrastructure and documentation are rec
 - Added `docs/firewall-ufw.md` with screenshots
 - Changed the SSH firewall rule to `limit` (rate limiting against repeated connection attempts)
 - Verified that SSH from Client01 still works
+- Installed Cockpit Navigator (file manager) from the 45Drives release package
+- Replaced the default Apache page with a custom NovaTech intranet page
+- Added a VirtualBox port forwarding rule (8080 to 80) to view the page from the host browser
 
 ## 2026-12-09
 - Updated Debian Server packages (`apt update` and `apt upgrade`, including a new kernel)
