@@ -34,7 +34,7 @@ Developed as part of the *Cloud Administrator Engineer* course (ITS Tech Talent 
 | 04 — Web Server Deployment | ✅ Completed
 | 04b — Web Management Interface (Cockpit) | ✅ Completed |
 | 05 — Incident Investigation and Troubleshooting | ⏳ Planned |
-| 06 — Infrastructure Security | ⏳ Planned |
+| 06 — Infrastructure Security | 🔄 In Progress |
 | 07 — Cloud Infrastructure Deployment | ⏳ Planned |
 | 08 — Infrastructure Automation (Terraform) | ⏳ Planned |
 
